@@ -25,4 +25,4 @@ Start with a practical 14-day trial on Ubuntu. Each session is designed for roug
 2. Cloud support: containers, deployment concepts, monitoring, incident response and Bash.
 3. Production-oriented operations: a reproducible local service and operational runbooks; cloud practice only within confirmed free-tier limits or local labs.
 
-The roadmap is a plan, not a statement of completed experience.
+
